@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "data-structures-and-algorithms-c"
+assignment: "lab-10-portfolio"
+owner:
+  username: "Msevvald"
+  id: 332808220
+  accepted_at: "2026-12-02T07:43:12Z"
+source:
+  owner: "Bahcesehir-University-26-27"
+  owner_id: 332375617
+  repo: "CMP2003_26_27_LAB10"
+  branch: "main"
